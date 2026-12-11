@@ -1,0 +1,107 @@
+{% extends "main.html" %}
+
+{#- الصفحة الرئيسية: تصميم خاص بها خارج قالب المقالات (Hallmark · Specimen) -#}
+{% block container %}
+<div class="md-content hm" data-md-component="content">
+
+  <section class="hm-hero wrap" aria-labelledby="hm-title">
+    <figure class="hm-word">
+      <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית</span>
+      <figcaption>
+        <span><b>بِرِيشيت</b>: «في البدء»</span>
+        <span>أوّل كلمة في التوراة، وبها يُسمّى سفر التكوين بالعبرية</span>
+      </figcaption>
+    </figure>
+
+    <div class="hm-head">
+      <h1 id="hm-title">النصّ من أصله،<br>لا من لغةٍ وسيطة.</h1>
+      <p class="lead">التناخ وتفاسيره والتلمود البابلي، منقولةً إلى العربية عن العبرية والآرامية.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="dat/tanakh/parshanut/rashi/bereshit/000001/">ابدأ القراءة</a>
+        <a class="btn btn--secondary" href="#hm-index-title">فهرس النصوص</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-vows wrap" aria-labelledby="hm-vows-title">
+    <h2 id="hm-vows-title">ما نلتزم به في كلّ صفحة</h2>
+    <ol>
+      <li><p>نترجم عن العبرية والآرامية مباشرةً، لا عن ترجمةٍ إنجليزية أو غيرها.</p></li>
+      <li><p>نبني الجملة كما يكتبها العربيّ، ولا نغيّر من المعنى شيئًا.</p></li>
+      <li><p>نشرح كلّ مصطلحٍ أو اسمٍ غريب بهامشٍ يظهر في موضعه.</p></li>
+      <li><p>نذكر المصدر الذي أُخذ عنه الأصل، ليرجع إليه من شاء.</p></li>
+    </ol>
+  </section>
+
+  <section class="hm-index wrap" aria-labelledby="hm-index-title">
+    <div class="intro">
+      <h2 id="hm-index-title">النصوص المنشورة</h2>
+      <p>تُضاف النصوص صفحةً بعد صفحة، ولكلّ نصٍّ هوامشه.</p>
+    </div>
+    <table class="hm-table">
+      <thead>
+        <tr><th scope="col">الكتاب</th><th scope="col">الموضع</th><th scope="col" class="note">موضوعه</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="book">تفسير راشي</td>
+          <td class="title"><a href="dat/tanakh/parshanut/rashi/bereshit/000001/">التكوين ١: ١</a></td>
+          <td class="note">لماذا افتُتحت التوراة بخبر الخلق.</td>
+        </tr>
+        <tr>
+          <td class="book">تفسير ابن عزرا</td>
+          <td class="title"><a href="dat/tanakh/parshanut/ibn-ezra/bereshit/000001/">التكوين ١: ١</a></td>
+          <td class="note">الباء في «بِرِيشيت» والإضافة.</td>
+        </tr>
+        <tr>
+          <td class="book">التلمود البابلي</td>
+          <td class="title"><a href="dat/talmud-bavli/zeraim/berakhot/000001/">براخوت ٢أ</a></td>
+          <td class="note">وقت قراءة الشماع في المساء.</td>
+        </tr>
+        <tr>
+          <td class="book">التلمود البابلي</td>
+          <td class="title"><a href="dat/talmud-bavli/zeraim/berakhot/000002/">براخوت ٢ب</a></td>
+          <td class="note">الفقير والكاهن وأوّل وقت الشماع.</td>
+        </tr>
+        <tr>
+          <td class="book">مقالات دينية</td>
+          <td class="title"><a href="dat/articles/000001/">حواشٍ على فرشة «وخرج»</a></td>
+          <td class="note">في العُشر، وفي حقيقة الشكر.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="hm-pair" aria-labelledby="hm-pair-title">
+    <div class="wrap">
+      <h2 id="hm-pair-title">الأصل، وبجانبه العربية</h2>
+      <div class="rows">
+        <figure>
+          <p class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ</p>
+          <p class="ar">في البدء برأ اللهُ السماواتِ والأرضَ.</p>
+          <figcaption>سفر التكوين ١: ١</figcaption>
+        </figure>
+        <figure>
+          <p class="he" lang="he" dir="rtl">מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בְּעַרְבִין</p>
+          <p class="ar">من أيّ وقتٍ يُقرأ الشِّماع في المساء؟</p>
+          <figcaption>المشناه، براخوت ٢أ</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-close wrap" aria-labelledby="hm-close-title">
+    <div class="inner">
+      <h2 id="hm-close-title">ابدأ من الكلمة الأولى.</h2>
+      <div class="sign">
+        <p>آخر ما أُضيف: براخوت ٢ب، في <time datetime="2026-11-24">٢٤ نوفمبر ٢٠٢٦</time>.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="dat/tanakh/parshanut/rashi/bereshit/000001/">ابدأ القراءة</a>
+          <a class="btn btn--secondary" href="library/">عن المكتبة</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+{% endblock %}

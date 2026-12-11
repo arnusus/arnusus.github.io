@@ -1,0 +1,25 @@
+[
+ {
+  "shape": "Manifesto",
+  "theme": "specimen",
+  "axes": "light/high-contrast-serif/cool",
+  "hero": "Ledge",
+  "nav": "edge-aligned bar with tabs",
+  "footer": "letter close",
+  "imagery": "none",
+  "photos": [],
+  "entry": "overrides/home.html",
+  "sections": [
+   "hero",
+   "vows",
+   "index",
+   "pair",
+   "close"
+  ],
+  "signature": "the first word of the Torah as a poster with its metric guides",
+  "waived": [],
+  "prompt": "Arabic website of Jewish sacred texts translations",
+  "date": "2026-12-11",
+  "mode": "build"
+ }
+]

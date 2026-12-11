@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.65rem; --text-sm: 0.7rem; --text-md: 0.8rem; --text-lg: 1.0rem; --text-xl: 1.25rem; --text-2xl: 1.5624rem; --text-3xl: 1.9528rem;
+  --text-display-s: clamp(1.8rem, 4vw + 0.4rem, 3.0rem); --text-display: clamp(2.2rem, 5vw + 0.8rem, 4.2rem);
+  --text-section: clamp(1.6rem, 2.5vw + 0.8rem, 2.8rem); --text-title: clamp(1.0rem, 0.75vw + 0.7rem, 1.3rem); --text-lead: clamp(0.9rem, 0.35vw + 0.8rem, 1.1rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(96.5% 0.016 82); --color-paper-2: oklch(93.5% 0.02 80); --color-paper-3: oklch(89% 0.024 78);
+  --color-ink: oklch(17% 0.012 60); --color-ink-2: oklch(28% 0.014 60); --color-muted: oklch(49% 0.014 65);
+  --color-rule: oklch(80% 0.018 75); --color-rule-2: oklch(66% 0.02 72);
+  --color-accent: oklch(45% 0.18 262); --color-accent-ink: oklch(97% 0.012 82); --color-focus: oklch(50% 0.18 262);
+  --color-guide: oklch(55% 0.16 262 / 0.5); --color-guide-solid: oklch(70% 0.09 262);
+  --font-display: "Amiri", "Traditional Arabic", serif; --font-body: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif; --font-text: var(--font-display);
+  --font-outlier: "Frank Ruhl Libre", "Times New Roman", serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px;
+  --shadow-card: none;
+  --tracking-display: 0; --display-weight: 400; --display-optical: 96;
+}
+
+/* الوضع الليلي: الحبر والورق متبادلان، والأزرق أفتح ليبقى مقروءًا */
+[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+  --color-paper: oklch(18% 0.012 70); --color-paper-2: oklch(22% 0.014 70); --color-paper-3: oklch(27% 0.016 70);
+  --color-ink: oklch(92% 0.016 82); --color-ink-2: oklch(84% 0.016 80); --color-muted: oklch(72% 0.016 75);
+  --color-rule: oklch(34% 0.016 72); --color-rule-2: oklch(46% 0.018 72);
+  --color-accent: oklch(76% 0.11 262); --color-accent-ink: oklch(18% 0.012 70); --color-focus: oklch(76% 0.12 262);
+  --color-guide: oklch(76% 0.11 262 / 0.5); --color-guide-solid: oklch(55% 0.09 262);
+}
